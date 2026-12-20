@@ -2,9 +2,9 @@
 
 **Рабочее пространство для администратора клиники**
 
-[Открыть демо](https://vagapov-studio.netlify.app/portfolio/salon-manager/site/)
+[Открыть демо](https://vagapovstudio.ru/portfolio/salon-manager/site/)
 
-[![Рабочее пространство для администратора клиники](assets/cover.jpg)](https://vagapov-studio.netlify.app/portfolio/salon-manager/site/)
+[![Рабочее пространство для администратора клиники](assets/cover.jpg)](https://vagapovstudio.ru/portfolio/salon-manager/site/)
 
 ## Задача
 
@@ -30,7 +30,7 @@ HTML, CSS и JavaScript, интерфейс одностраничного пр�
 
 ## Связаться
 
-[Обсудить проект в Telegram](https://t.me/vagapov_studio) · [Написать на почту](mailto:vagapov.studio.pro@gmail.com) · [Сайт студии](https://vagapov-studio.netlify.app/)
+[Обсудить проект в Telegram](https://t.me/vagapov_studio) · [Написать на почту](mailto:vagapov.studio.pro@gmail.com) · [Сайт студии](https://vagapovstudio.ru/)
 
 ---
 
